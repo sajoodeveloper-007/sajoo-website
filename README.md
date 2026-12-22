@@ -19,13 +19,27 @@ Open http://localhost:3000.
 | --- | --- |
 | `npm run dev` | Development server |
 | `npm run check` | Lint, typecheck and production build |
-| `npm start` | Serve the production build |
+| `npm run preview` | Build, then serve the site in Cloudflare's local runtime |
+| `npm run deploy` | Build and deploy to Cloudflare by hand |
 
 ## Configuration
 
 | Variable | Purpose |
 | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Public URL used for social sharing links. Set it at build time |
+
+## Deployment
+
+The site is exported as static files to `out/` and hosted on Cloudflare Workers (`wrangler.jsonc`).
+With the repository connected in Cloudflare, merges into `main` deploy automatically:
+
+| Setting | Value |
+| --- | --- |
+| Build command | `npm run build` |
+| Deploy command | `npx wrangler deploy` |
+| Build variable | `NEXT_PUBLIC_SITE_URL` |
+
+Static export means no server features: API routes, server actions and on-demand rendering will not work.
 
 ## Editing content
 
