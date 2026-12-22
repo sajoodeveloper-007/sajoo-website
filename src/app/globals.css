@@ -1,0 +1,142 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-tablet: 810px;
+  --breakpoint-desktop: 1200px;
+
+  --font-sans: "Inter", "Inter Fallback", sans-serif;
+  --font-serif: "Inria Serif", "Inria Serif Fallback", serif;
+
+  --color-teal: #1b6b6b;
+  --color-ink: #5c5c70;
+  --color-ink-strong: #1c1410;
+  --color-prose: #666666;
+  --color-violet: #5e53e9;
+  --color-indigo: #3a3583;
+  --color-cream: #fcfaef;
+  --color-sand: #fceeca;
+  --color-honey: #fff1cc;
+  --color-mist: #fcfcfc;
+  --color-ring: #d9dbd8;
+
+  --shadow-nav:
+    0 0.48px 0.87px -1px rgb(0 0 0 / 0.15), 0 1.83px 3.3px -2px rgb(0 0 0 / 0.14),
+    0 8px 14.4px -3px rgb(0 0 0 / 0.1);
+  --shadow-menu: 0 8px 40px rgb(0 0 0 / 0.1);
+
+  /* Sampled from the source spring: stiffness 140, damping 40, mass 1. */
+  --ease-spring: linear(0, 0.1457, 0.3328, 0.4841, 0.6015, 0.6922, 0.7623, 0.8164, 0.8582, 0.8905, 0.9154, 0.9347, 0.9496, 0.961, 0.9699, 0.9768, 0.9821, 0.9861, 0.9893, 0.9917, 0.9936, 0.9951, 0.9962, 0.9971, 1);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 96px;
+  }
+
+  body {
+    background: #fff;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-violet);
+    outline-offset: 3px;
+  }
+}
+
+/* Page gutter shared by every full-width section. */
+@utility section-shell {
+  @apply mx-auto w-full max-w-[1440px] px-4 tablet:px-5 desktop:px-10;
+}
+
+/* Type scale: mobile, tablet, desktop. */
+@utility type-alt-glyphs {
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+}
+
+@utility type-display {
+  @apply type-alt-glyphs text-[40px] font-bold leading-[1.1] tracking-[-0.04em] tablet:text-[50px] desktop:text-[64px];
+}
+
+@utility type-page-title {
+  @apply text-[48px] font-bold leading-none tablet:text-[64px] desktop:text-[80px];
+}
+
+@utility type-heading {
+  @apply type-alt-glyphs text-[24px] font-bold leading-[1.2] tracking-[-0.04em] tablet:text-[36px] desktop:text-[48px];
+}
+
+@utility type-card-title {
+  @apply font-serif text-[20px] leading-[1.2] tablet:text-[26px] desktop:text-[32px];
+}
+
+@utility type-subheading {
+  @apply text-[16px] font-semibold leading-[1.2] tablet:text-[20px] desktop:text-[28px];
+}
+
+@utility type-lead {
+  @apply text-[16px] leading-[1.8] desktop:text-[18px];
+}
+
+@utility type-body {
+  @apply type-alt-glyphs text-[14px] leading-[1.4] tracking-[-0.02em] tablet:text-[16px] tablet:leading-[1.6];
+}
+
+@utility type-label {
+  @apply text-[14px] font-semibold leading-[1.2] desktop:text-[18px];
+}
+
+@utility type-badge {
+  @apply text-[12px] leading-[1.6] tracking-[-0.02em] tablet:text-[14px];
+}
+
+/* Entrance motion. Hidden states only apply when scripting and motion are available. */
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(var(--enter-from, 100px));
+  }
+}
+
+@utility animate-enter {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: enter 1.6s var(--ease-spring) 0.3s backwards;
+  }
+}
+
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  /* Children move, not the section, so anchor links still resolve to its true position. */
+  [data-reveal] > * {
+    transition:
+      opacity 1.6s var(--ease-spring) 0.2s,
+      transform 1.6s var(--ease-spring) 0.2s;
+  }
+
+  [data-reveal="hidden"] > * {
+    opacity: 0;
+    transform: translateY(200px);
+  }
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
