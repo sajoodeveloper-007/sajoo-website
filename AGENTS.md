@@ -17,6 +17,7 @@ React 19, TypeScript strict, Tailwind CSS v4.
 
 - `npm run dev`: start the dev server
 - `npm run check`: lint, typecheck and production build
+- `npm run preview`: serve the build in Cloudflare's local runtime
 
 ## Structure
 
@@ -30,6 +31,7 @@ React 19, TypeScript strict, Tailwind CSS v4.
 
 ## Conventions
 
+- The site is a static export hosted on Cloudflare: no API routes, server actions or on-demand rendering
 - Named exports, 2-space indentation, no `any`
 - Breakpoints: `tablet` 810px, `desktop` 1200px. Styles are mobile first
 - Use the `type-*` utilities for text and theme tokens for colour, not one-off values
