@@ -1,0 +1,4326 @@
+{
+ "privacy-policy": {
+  "title": "Privacy Policy",
+  "subtitle": "SAJOO – Every Celebration Begins with Sajoo",
+  "blocks": [
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "At "
+     },
+     {
+      "text": "Sajoo",
+      "bold": true
+     },
+     {
+      "text": ", operated by "
+     },
+     {
+      "text": "INOOKEY AI TECHNOLOGY PRIVATE LIMITED",
+      "bold": true
+     },
+     {
+      "text": " (“Company”, “Sajoo”, “we”, “our” or “us”), we respect your privacy and are committed to protecting the personal information of everyone who uses our website, mobile applications and related services."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo is a technology-enabled marketplace connecting customers with independent artists and celebration service professionals."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "This Privacy Policy explains how we collect, use, store, process, share and protect your personal information when you access or use the Sajoo website, Customer App, Artist App and associated services."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "By accessing or using Sajoo, you acknowledge that you have read and understood this Privacy Policy. Where consent is legally required, we will obtain your consent before processing your personal information."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1. INFORMATION WE COLLECT",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Depending on how you use Sajoo, we may collect the following categories of information."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1.1 Personal Information",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "We may collect:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Full name."
+      }
+     ],
+     [
+      {
+       "text": "Mobile number and email address."
+      }
+     ],
+     [
+      {
+       "text": "Date of birth, where required."
+      }
+     ],
+     [
+      {
+       "text": "Profile photograph."
+      }
+     ],
+     [
+      {
+       "text": "Residential or service location."
+      }
+     ],
+     [
+      {
+       "text": "Communication preferences."
+      }
+     ],
+     [
+      {
+       "text": "Account registration and authentication information."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1.2 Artist Verification Information",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Artists registering on Sajoo may be required to provide additional information for identity verification and platform security, including:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Government-issued identity documents, where required."
+      }
+     ],
+     [
+      {
+       "text": "Professional photographs and portfolio images."
+      }
+     ],
+     [
+      {
+       "text": "Professional experience and service details."
+      }
+     ],
+     [
+      {
+       "text": "Business or professional information."
+      }
+     ],
+     [
+      {
+       "text": "Bank account details required for eligible payments."
+      }
+     ],
+     [
+      {
+       "text": "Service areas and availability."
+      }
+     ],
+     [
+      {
+       "text": "Other supporting documents requested during verification."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Such information may be used to review artist applications, verify submitted details and determine eligibility to provide services through Sajoo."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1.3 Customer Booking Information",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "When customers book services through Sajoo, we may collect:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Selected service and artist details."
+      }
+     ],
+     [
+      {
+       "text": "Booking date and time."
+      }
+     ],
+     [
+      {
+       "text": "Service address and location."
+      }
+     ],
+     [
+      {
+       "text": "Special service instructions and preferences."
+      }
+     ],
+     [
+      {
+       "text": "Booking history."
+      }
+     ],
+     [
+      {
+       "text": "Communication between customers and artists relating to bookings."
+      }
+     ],
+     [
+      {
+       "text": "Cancellation, refund and transaction records."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1.4 Location Information",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo may collect location information to facilitate location-based services."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "This may include:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Current or approximate device location."
+      }
+     ],
+     [
+      {
+       "text": "Customer service addresses."
+      }
+     ],
+     [
+      {
+       "text": "Artist service locations."
+      }
+     ],
+     [
+      {
+       "text": "Location information used to identify nearby professionals."
+      }
+     ],
+     [
+      {
+       "text": "Location information used for booking coordination and live tracking."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Where enabled, location permissions may be requested through your device settings."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Live location information will be used for relevant operational purposes, such as facilitating artist tracking and providing customers with estimated arrival information during an active booking."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Users can manage location permissions through their device settings. Disabling location access may affect certain Platform features."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1.5 SOS and Emergency Contact Information",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "The Sajoo Artist App may allow artists to register up to three emergency contacts, such as family members or trusted individuals."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "We may collect:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Emergency contact names."
+      }
+     ],
+     [
+      {
+       "text": "Mobile numbers."
+      }
+     ],
+     [
+      {
+       "text": "Relationship or contact descriptions, where provided."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Artists are responsible for obtaining appropriate permission from their emergency contacts before submitting their information."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "This information is used to support the artist safety and emergency assistance features of Sajoo."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1.6 Financial and Payment Information",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "We may collect or receive information relating to:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Booking payments."
+      }
+     ],
+     [
+      {
+       "text": "Transaction references."
+      }
+     ],
+     [
+      {
+       "text": "Payment status."
+      }
+     ],
+     [
+      {
+       "text": "Refund information."
+      }
+     ],
+     [
+      {
+       "text": "Artist payout and settlement details."
+      }
+     ],
+     [
+      {
+       "text": "Bank account information required for artist payments."
+      }
+     ],
+     [
+      {
+       "text": "Applicable commission and platform fee records."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Payments may be processed through authorised third-party payment gateways."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo does not intend to collect or store complete card credentials, PINs or banking passwords through its Platform."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1.7 Usage and Technical Information",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "When you access Sajoo, we may automatically collect certain technical information, including:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "IP address."
+      }
+     ],
+     [
+      {
+       "text": "Device type and operating system."
+      }
+     ],
+     [
+      {
+       "text": "Browser type."
+      }
+     ],
+     [
+      {
+       "text": "Application version."
+      }
+     ],
+     [
+      {
+       "text": "Login timestamps."
+      }
+     ],
+     [
+      {
+       "text": "Pages and features accessed."
+      }
+     ],
+     [
+      {
+       "text": "Session information."
+      }
+     ],
+     [
+      {
+       "text": "Error logs and diagnostic information."
+      }
+     ],
+     [
+      {
+       "text": "Device identifiers, where permitted."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "This information helps us maintain Platform functionality, improve security and understand how users interact with Sajoo."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1.8 Cookies and Similar Technologies",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Our website may use cookies and similar technologies to:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Improve website functionality."
+      }
+     ],
+     [
+      {
+       "text": "Remember user preferences."
+      }
+     ],
+     [
+      {
+       "text": "Understand website traffic."
+      }
+     ],
+     [
+      {
+       "text": "Analyse Platform performance."
+      }
+     ],
+     [
+      {
+       "text": "Improve user experience."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Users may manage cookies through their browser settings. Disabling certain cookies may affect website functionality."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2. HOW WE USE YOUR INFORMATION",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo collects and processes personal information for legitimate business purposes and other purposes permitted by applicable law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "These purposes include:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2.1 Account Management",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Creating and maintaining user accounts."
+      }
+     ],
+     [
+      {
+       "text": "Authenticating users through OTP or other verification methods."
+      }
+     ],
+     [
+      {
+       "text": "Managing customer and artist profiles."
+      }
+     ],
+     [
+      {
+       "text": "Providing account-related notifications."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2.2 Booking and Service Facilitation",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Connecting customers with suitable artists."
+      }
+     ],
+     [
+      {
+       "text": "Facilitating bookings and confirmations."
+      }
+     ],
+     [
+      {
+       "text": "Sharing relevant booking details between customers and artists."
+      }
+     ],
+     [
+      {
+       "text": "Managing scheduling, rescheduling and cancellations."
+      }
+     ],
+     [
+      {
+       "text": "Providing booking updates and reminders."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2.3 Artist Verification and Safety",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Reviewing artist registration applications."
+      }
+     ],
+     [
+      {
+       "text": "Verifying submitted identity and professional documents."
+      }
+     ],
+     [
+      {
+       "text": "Managing approval, rejection and document resubmission."
+      }
+     ],
+     [
+      {
+       "text": "Supporting artist safety features and emergency contact functionality."
+      }
+     ],
+     [
+      {
+       "text": "Investigating complaints and suspicious activities."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2.4 Payments and Financial Operations",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Processing booking payments."
+      }
+     ],
+     [
+      {
+       "text": "Facilitating artist settlements."
+      }
+     ],
+     [
+      {
+       "text": "Managing commissions and applicable charges."
+      }
+     ],
+     [
+      {
+       "text": "Processing eligible refunds."
+      }
+     ],
+     [
+      {
+       "text": "Maintaining financial and transaction records."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2.5 Location-Based Features",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Displaying nearby artists."
+      }
+     ],
+     [
+      {
+       "text": "Identifying service availability based on location."
+      }
+     ],
+     [
+      {
+       "text": "Facilitating artist navigation and arrival tracking."
+      }
+     ],
+     [
+      {
+       "text": "Supporting location sharing during active bookings."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2.6 Communication and Customer Support",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Responding to enquiries and complaints."
+      }
+     ],
+     [
+      {
+       "text": "Sending OTPs and account verification messages."
+      }
+     ],
+     [
+      {
+       "text": "Providing booking confirmations and updates."
+      }
+     ],
+     [
+      {
+       "text": "Communicating policy changes and important announcements."
+      }
+     ],
+     [
+      {
+       "text": "Sending promotional communications where permitted and subject to applicable consent requirements."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2.7 Platform Improvement",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Analysing user behaviour and engagement."
+      }
+     ],
+     [
+      {
+       "text": "Improving application performance."
+      }
+     ],
+     [
+      {
+       "text": "Identifying technical issues."
+      }
+     ],
+     [
+      {
+       "text": "Developing new features and services."
+      }
+     ],
+     [
+      {
+       "text": "Preventing fraudulent or unauthorised activities."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "3. HOW WE SHARE YOUR INFORMATION",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo does not sell or rent users’ personal information to third parties for their independent commercial use."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "However, we may share relevant information in the following circumstances."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "3.1 Between Customers and Artists",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "To facilitate a booking, relevant information may be shared between the customer and the selected artist."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "This may include:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Name and contact information."
+      }
+     ],
+     [
+      {
+       "text": "Booking date and time."
+      }
+     ],
+     [
+      {
+       "text": "Service requirements."
+      }
+     ],
+     [
+      {
+       "text": "Service location."
+      }
+     ],
+     [
+      {
+       "text": "Relevant booking instructions."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Only information reasonably necessary for facilitating the service should be shared."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "3.2 Third-Party Service Providers",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "We may engage authorised third-party providers for:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Payment processing."
+      }
+     ],
+     [
+      {
+       "text": "OTP and communication services."
+      }
+     ],
+     [
+      {
+       "text": "Cloud hosting and data storage."
+      }
+     ],
+     [
+      {
+       "text": "Application analytics."
+      }
+     ],
+     [
+      {
+       "text": "Mapping and navigation services."
+      }
+     ],
+     [
+      {
+       "text": "Technical maintenance and security."
+      }
+     ],
+     [
+      {
+       "text": "Customer support infrastructure."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "These providers may process information on our behalf under appropriate contractual and security arrangements."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "3.3 Legal and Regulatory Requirements",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "We may disclose information where necessary to:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Comply with applicable laws and regulations."
+      }
+     ],
+     [
+      {
+       "text": "Respond to valid legal requests or court orders."
+      }
+     ],
+     [
+      {
+       "text": "Cooperate with authorised government authorities."
+      }
+     ],
+     [
+      {
+       "text": "Investigate fraud or security incidents."
+      }
+     ],
+     [
+      {
+       "text": "Protect the legal rights and safety of Sajoo, its users and other individuals."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "3.4 Business Transfers",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "In the event of a merger, acquisition, restructuring, investment transaction or sale of business assets, personal information may be transferred as part of the transaction, subject to applicable privacy laws and appropriate safeguards."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "4. HOW WE PROTECT YOUR INFORMATION",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo takes reasonable technical and organisational measures to protect personal information against unauthorised access, alteration, disclosure, misuse or destruction."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "These measures may include:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Secure authentication and access controls."
+      }
+     ],
+     [
+      {
+       "text": "Encryption and secure data transmission where appropriate."
+      }
+     ],
+     [
+      {
+       "text": "Restricted access to sensitive information."
+      }
+     ],
+     [
+      {
+       "text": "Secure document storage."
+      }
+     ],
+     [
+      {
+       "text": "Regular security monitoring and updates."
+      }
+     ],
+     [
+      {
+       "text": "Internal access management procedures."
+      }
+     ],
+     [
+      {
+       "text": "Measures to identify and address security vulnerabilities."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Access to sensitive information is limited to authorised personnel and service providers who require such access for legitimate operational purposes."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Although we take reasonable steps to safeguard information, no internet-based platform or electronic storage system can guarantee absolute security."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "In the event of a personal data breach, Sajoo will take appropriate steps in accordance with applicable legal requirements."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "5. DATA RETENTION",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo retains personal information only for as long as reasonably necessary to fulfil the purposes for which it was collected, including:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Maintaining active user accounts."
+      }
+     ],
+     [
+      {
+       "text": "Processing and managing bookings."
+      }
+     ],
+     [
+      {
+       "text": "Maintaining financial and transaction records."
+      }
+     ],
+     [
+      {
+       "text": "Meeting applicable legal and regulatory requirements."
+      }
+     ],
+     [
+      {
+       "text": "Resolving disputes and investigating complaints."
+      }
+     ],
+     [
+      {
+       "text": "Preventing fraud and maintaining Platform security."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "When personal information is no longer required, Sajoo will take reasonable steps to delete, anonymise or securely dispose of it, subject to applicable legal retention obligations."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Certain financial, verification or transaction records may need to be retained for statutory or regulatory purposes even after account closure."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6. YOUR PRIVACY RIGHTS",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Subject to applicable Indian data protection laws, users may have the right to:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.1. Request information about the personal data processed by Sajoo."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.2. Request correction of inaccurate or incomplete personal information."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.3. Request deletion of personal information where legally permissible."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.4. Withdraw consent for processing activities based on consent."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.5. Raise grievances regarding the collection or processing of personal information."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.6. Nominate another individual to exercise applicable data protection rights in circumstances permitted by law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.7. Opt out of promotional communications."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "To exercise these rights, users may contact Sajoo through the contact details provided in this Privacy Policy."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Withdrawal of consent may affect our ability to provide certain services or Platform features."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "7. THIRD-PARTY LINKS AND SERVICES",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo may contain links to external websites, applications and services operated by third parties."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "These services may have their own privacy policies, terms and data practices."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo does not control the privacy practices of independent third-party websites and encourages users to review their privacy policies before sharing personal information."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "8. CHILDREN’S PRIVACY",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo is primarily intended for individuals aged 18 years and above."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "We do not knowingly permit individuals below the applicable age of digital consent to independently register or use the Platform in violation of applicable law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Where processing of children’s personal data is legally permitted, any required parental or guardian consent and additional safeguards will be obtained or implemented in accordance with applicable law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "If we become aware that personal information has been collected in violation of applicable children’s privacy requirements, we will take appropriate steps to address the situation."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "9. MARKETING AND COMMUNICATIONS",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo may communicate with users through:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "SMS messages."
+      }
+     ],
+     [
+      {
+       "text": "Email."
+      }
+     ],
+     [
+      {
+       "text": "Phone calls."
+      }
+     ],
+     [
+      {
+       "text": "In-app notifications."
+      }
+     ],
+     [
+      {
+       "text": "WhatsApp or other authorised communication channels, where applicable."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "These communications may include booking confirmations, OTPs, service updates, account notifications, promotional offers and announcements."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Transactional and security-related communications may continue where necessary to provide the services."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Users may opt out of promotional communications through the available unsubscribe mechanism or by contacting Sajoo."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "10. LOCATION TRACKING AND DEVICE PERMISSIONS",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Certain Sajoo features may require access to device permissions."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "These may include:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Location access for nearby artist discovery."
+      }
+     ],
+     [
+      {
+       "text": "Live location access for active bookings and artist tracking."
+      }
+     ],
+     [
+      {
+       "text": "Camera access for profile photographs and portfolio uploads."
+      }
+     ],
+     [
+      {
+       "text": "Gallery or media access for uploading images and videos."
+      }
+     ],
+     [
+      {
+       "text": "Notification permissions for booking updates and alerts."
+      }
+     ],
+     [
+      {
+       "text": "Contact-related permissions where required for voluntarily using emergency contact features."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo will request relevant permissions through the device’s operating system."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Users can manage or revoke permissions through their device settings. However, disabling certain permissions may limit the availability of corresponding features."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "11. ARTIST COMMUNITY AND USER-GENERATED CONTENT",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo may offer community features allowing artists to share:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Professional photographs and videos."
+      }
+     ],
+     [
+      {
+       "text": "Work portfolios."
+      }
+     ],
+     [
+      {
+       "text": "Service-related updates."
+      }
+     ],
+     [
+      {
+       "text": "Professional requirements."
+      }
+     ],
+     [
+      {
+       "text": "Tips and recommendations."
+      }
+     ],
+     [
+      {
+       "text": "Comments and discussions."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Content submitted to community features may undergo administrative review before becoming publicly visible."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Users should avoid sharing confidential, sensitive or unnecessary personal information through public community features."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo may remove content that violates its community guidelines, intellectual property requirements or applicable laws."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "12. LOYALTY PROGRAMME INFORMATION",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo may operate loyalty programmes for customers and artists."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Information relating to loyalty programmes may include:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Loyalty card details."
+      }
+     ],
+     [
+      {
+       "text": "Points earned."
+      }
+     ],
+     [
+      {
+       "text": "Points redeemed."
+      }
+     ],
+     [
+      {
+       "text": "Reward eligibility."
+      }
+     ],
+     [
+      {
+       "text": "Transaction-related reward history."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "This information is used to administer loyalty benefits, calculate eligible rewards and prevent misuse of the programme."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "The use of loyalty points is governed by the applicable Sajoo Loyalty Programme Terms."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "13. INTERNATIONAL DATA TRANSFERS",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo primarily operates in India but may use third-party technology providers whose infrastructure or servers are located in other jurisdictions."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Where personal information is transferred or processed outside India, Sajoo will take steps to ensure that such processing complies with applicable Indian data protection laws and relevant transfer restrictions."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "14. CHANGES TO THIS PRIVACY POLICY",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo reserves the right to modify or update this Privacy Policy from time to time."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Any revised version will be published on the Sajoo website or application with an updated effective date."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Where required by law, users will be notified of material changes and fresh consent will be obtained where necessary."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "We encourage users to periodically review this Privacy Policy to stay informed about how their information is handled."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "15. GRIEVANCE REDRESSAL AND CONTACT INFORMATION",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "If you have questions, concerns, complaints or requests relating to your personal information or this Privacy Policy, you may contact Sajoo through the details below."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "SAJOO",
+      "bold": true
+     },
+     {
+      "text": "Operated by: "
+     },
+     {
+      "text": "INOOKEY AI TECHNOLOGY PRIVATE LIMITEDEmail:",
+      "bold": true
+     },
+     {
+      "text": " info@inookey.co.uk"
+     },
+     {
+      "text": "Location:",
+      "bold": true
+     },
+     {
+      "text": " Mumbai, Maharashtra, India."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo will review and address privacy-related grievances within the timelines prescribed under applicable law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "© 2026 INOOKEY AI TECHNOLOGY PRIVATE LIMITED. All Rights Reserved.",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Every Celebration Begins with Sajoo."
+     }
+    ]
+   }
+  ]
+ },
+ "terms-and-conditions": {
+  "title": "Terms and Conditions",
+  "subtitle": "SAJOO – Every Celebration Begins with Sajoo",
+  "blocks": [
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "These Terms and Conditions (“Terms”) govern your access to and use of the Sajoo website, mobile applications, platforms and related services (collectively referred to as the “Platform”)."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo is operated by "
+     },
+     {
+      "text": "INOOKEY AI TECHNOLOGY PRIVATE LIMITED",
+      "bold": true
+     },
+     {
+      "text": " (“Company”, “Sajoo”, “we”, “our” or “us”), a company incorporated under the laws of India."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo provides a technology-enabled marketplace that connects customers with independent artists and celebration service professionals for the discovery, booking and provision of services."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "By accessing, registering on or using the Sajoo Platform, you acknowledge that you have read, understood and agreed to these Terms. If you do not agree, you must discontinue using the Platform."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1. ACCEPTANCE OF TERMS",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1.1. By accessing or using Sajoo, you agree to comply with these Terms, our Privacy Policy, Cancellation and Refund Policy, and any other policies published on the Platform."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1.2. These Terms apply to:"
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Customers booking services through Sajoo."
+      }
+     ],
+     [
+      {
+       "text": "Artists and service providers registering on Sajoo."
+      }
+     ],
+     [
+      {
+       "text": "Visitors browsing the website or application."
+      }
+     ],
+     [
+      {
+       "text": "Any other individual accessing or using the Platform."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1.3. Users must be at least 18 years of age to independently register and use the Platform."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "1.4. Individuals below 18 years may access services only through a parent or legal guardian, where legally permissible."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2. ABOUT SAJOO AND ITS SERVICES",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2.1. Sajoo operates a digital marketplace designed to connect customers with independent artists and professionals offering celebration-related services."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2.2. Services may include, but are not limited to:"
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Mehendi services."
+      }
+     ],
+     [
+      {
+       "text": "Makeup and bridal makeup."
+      }
+     ],
+     [
+      {
+       "text": "Hair styling."
+      }
+     ],
+     [
+      {
+       "text": "Saree draping."
+      }
+     ],
+     [
+      {
+       "text": "Nail art."
+      }
+     ],
+     [
+      {
+       "text": "Other celebration, beauty and event-related services introduced on the Platform."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2.3. Sajoo provides technology infrastructure for discovering professionals, viewing profiles, comparing services, making bookings, processing payments and facilitating communication."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2.4. Sajoo is not the direct employer of artists or service providers listed on the Platform. Unless expressly stated otherwise, artists operate as independent service providers and are responsible for delivering their respective services."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "2.5. Sajoo does not guarantee the availability, suitability, quality or outcome of every service listed by an independent provider."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "3. CHANGES TO TERMS",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "3.1. Sajoo reserves the right to amend, update or modify these Terms at any time."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "3.2. Updated Terms will be published on the website or application with a revised effective date."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "3.3. Where required by applicable law, users will be notified of material changes."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "3.4. Continued use of the Platform after revised Terms become effective constitutes acceptance of the updated Terms, to the extent permitted by applicable law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "4. ACCOUNT REGISTRATION AND SECURITY",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "4.1. Certain features of Sajoo require users to create an account using the information requested by the Platform."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "4.2. Users agree to provide accurate, complete and current information during registration."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "4.3. Users are responsible for:"
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Maintaining the confidentiality of their login credentials."
+      }
+     ],
+     [
+      {
+       "text": "Securing their registered mobile number and email address."
+      }
+     ],
+     [
+      {
+       "text": "Ensuring that their account is not accessed by unauthorised individuals."
+      }
+     ],
+     [
+      {
+       "text": "Informing Sajoo immediately of suspected account misuse."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "4.4. Users must not create fraudulent, duplicate or misleading accounts."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "4.5. Sajoo reserves the right to restrict, suspend or terminate accounts involving suspected fraud, impersonation, misuse or violations of these Terms."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "5. CUSTOMER RESPONSIBILITIES",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Customers using Sajoo agree to:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "5.1. Provide accurate booking details, including service requirements, location, date, time and contact information."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "5.2. Review the artist’s profile, portfolio, pricing, service description and availability before confirming a booking."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "5.3. Make payments through the authorised payment methods available on Sajoo."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "5.4. Ensure that the service location is accessible and suitable for the booked service."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "5.5. Treat artists and service professionals respectfully and refrain from harassment, discrimination, abuse or inappropriate conduct."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "5.6. Avoid making false complaints, fraudulent payment claims or misleading reviews."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "5.7. Communicate relevant changes to the booking in a timely manner."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo reserves the right to take appropriate action against customers who repeatedly misuse the Platform or engage in misconduct."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6. ARTIST AND SERVICE PROVIDER RESPONSIBILITIES",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.1. Artists registering on Sajoo must provide accurate personal, professional and verification information."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.2. Artists may be required to submit identity documents, photographs, professional information, bank details and other documents requested by Sajoo."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.3. Artists are responsible for ensuring that:"
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Their professional profiles and portfolios are genuine."
+      }
+     ],
+     [
+      {
+       "text": "Their listed services and prices are accurate."
+      }
+     ],
+     [
+      {
+       "text": "They maintain the necessary professional skills and qualifications, where applicable."
+      }
+     ],
+     [
+      {
+       "text": "They honour confirmed bookings."
+      }
+     ],
+     [
+      {
+       "text": "They arrive at the agreed location at the scheduled time."
+      }
+     ],
+     [
+      {
+       "text": "They maintain professional conduct and hygiene."
+      }
+     ],
+     [
+      {
+       "text": "They comply with applicable laws and regulations."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.4. Artists must not accept bookings with the intention of cancelling without a valid reason or divert customers away from Sajoo to avoid applicable platform charges."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.5. Artists must not upload stolen photographs, misleading portfolios or content belonging to other professionals without permission."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.6. Sajoo reserves the right to review, verify, approve, reject, suspend or remove artist accounts based on verification results, complaints, performance or policy violations."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "6.7. Artists remain responsible for their own business operations, applicable taxes, licences, permissions and legal obligations."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "7. BOOKINGS AND CONFIRMATIONS",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "7.1. Customers may browse available professionals and request or confirm bookings through the Platform."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "7.2. A booking is considered confirmed when the booking process has been successfully completed and the required payment confirmation has been received, subject to the booking terms displayed at checkout."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "7.3. Service availability is subject to the artist’s schedule and confirmation."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "7.4. Customers must verify all booking information before completing payment."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "7.5. Any changes to the service, date, time, location or requirements are subject to availability and acceptance by the concerned artist and, where necessary, Sajoo."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "7.6. Sajoo may facilitate communication between customers and artists to resolve booking-related concerns."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "7.7. Sajoo reserves the right to cancel or decline bookings in cases involving technical errors, suspected fraudulent activity, unavailable services or other legitimate operational reasons."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "8. PAYMENTS AND PLATFORM FEES",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "8.1. Payments for bookings must be made through the authorised payment gateway or other payment methods provided by Sajoo."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "8.2. Full payment may be required at the time of booking, as displayed during checkout."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "8.3. Applicable service charges, taxes and other fees, if any, will be disclosed before payment confirmation."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "8.4. Sajoo may charge artists a platform commission for bookings facilitated through the Platform, in accordance with the applicable artist agreement."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "8.5. Sajoo may use authorised third-party payment gateway providers to process transactions."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "8.6. Sajoo does not store complete payment card credentials unless expressly permitted under applicable law and security standards."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "8.7. Payment processing may be subject to the terms, conditions and policies of the respective payment service provider."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "9. CANCELLATION, REFUNDS AND RESCHEDULING",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "9.1. All cancellations, refunds and rescheduling requests will be governed by Sajoo’s separately published Cancellation and Refund Policy."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "9.2. Sajoo currently provides a 48-hour free cancellation window, subject to the conditions and eligibility requirements stated in the applicable Cancellation Policy."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "9.3. Cancellation requests must be submitted through the designated Platform process or communicated to Sajoo through its official support channels."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "9.4. Eligible refunds will be processed according to the applicable policy and may be credited to the original payment method or provided through Sajoo loyalty benefits, where legally permissible and accepted by the customer."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "9.5. Refund timelines may depend on the payment gateway, banking institution and payment method."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "9.6. Repeated cancellations, fraudulent refund requests or misuse of cancellation provisions may result in account restrictions."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "9.7. Artist cancellations, no-shows and service failures will be addressed under Sajoo’s Artist Cancellation Policy and applicable enforcement procedures."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "10. SAJOO LOYALTY PROGRAMME",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "10.1. Sajoo may introduce loyalty programmes for customers and artists through dedicated loyalty cards or other Platform features."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "10.2. Loyalty points are promotional or reward-based benefits and are not equivalent to cash, unless expressly stated otherwise."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "10.3. Loyalty points may be earned, accumulated or redeemed according to the programme rules published by Sajoo."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "10.4. Sajoo reserves the right to modify loyalty benefits, eligibility criteria, earning mechanisms and redemption conditions, subject to applicable law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "10.5. Loyalty points cannot be transferred, sold or exchanged for cash unless expressly authorised by Sajoo."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "11. VERIFICATION AND REVIEWS",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "11.1. Sajoo may conduct identity and document verification of artists to improve Platform trust and safety."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "11.2. Verification does not constitute an absolute guarantee of an artist’s professional competence, conduct, reliability or service quality."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "11.3. Customers and artists may submit reviews and feedback following completed bookings."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "11.4. Reviews must be honest, relevant and based on genuine experiences."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "11.5. Users must not publish defamatory, abusive, misleading, discriminatory or fraudulent content."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "11.6. Sajoo reserves the right to moderate, remove or restrict reviews that violate Platform policies or applicable laws."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "11.7. Sajoo may investigate complaints and take appropriate action, including warnings, restrictions or account suspension."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "12. USER-GENERATED CONTENT AND INTELLECTUAL PROPERTY",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "12.1. Users retain ownership of the original content they upload, subject to any third-party rights."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "12.2. By uploading photographs, videos, portfolios, reviews or other materials to Sajoo, users grant the Company a non-exclusive, worldwide, royalty-free licence to host, store, reproduce, display and distribute such content for operating, promoting and improving the Platform."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "12.3. This licence will remain effective for as long as reasonably necessary for the stated purposes, subject to applicable law and the user’s rights."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "12.4. Users represent that they have the necessary rights and permissions to upload and share their content."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "12.5. All Sajoo branding, logos, trademarks, software, website design, text, graphics and proprietary materials belong to the Company or its licensors."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "12.6. No individual may copy, reproduce, distribute, modify or commercially exploit Sajoo intellectual property without prior written permission."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "13. COMMUNITY GUIDELINES",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "13.1. Sajoo may provide community features where artists can share photographs, videos, professional updates, requirements, tips and comments."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "13.2. Community contributions may be subject to administrative review and approval before publication."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "13.3. Users must not upload:"
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Illegal or offensive material."
+      }
+     ],
+     [
+      {
+       "text": "Misleading or fraudulent information."
+      }
+     ],
+     [
+      {
+       "text": "Copyright-infringing content."
+      }
+     ],
+     [
+      {
+       "text": "Harassment, hate speech or discriminatory content."
+      }
+     ],
+     [
+      {
+       "text": "Unauthorised personal information."
+      }
+     ],
+     [
+      {
+       "text": "Spam or promotional content unrelated to the community."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "13.4. Sajoo reserves the right to reject, remove or restrict any content that violates these guidelines."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "14. THIRD-PARTY SERVICES AND LINKS",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "14.1. Sajoo may integrate third-party services, including payment gateways, mapping services, location services, communication tools and other technology providers."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "14.2. These services may be governed by separate terms and privacy policies."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "14.3. Sajoo is not responsible for independent third-party service interruptions, inaccuracies, failures or policies beyond its reasonable control."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "14.4. Users access third-party services at their own risk, subject to applicable law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "15. LIMITATION OF RESPONSIBILITY",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "15.1. Sajoo acts as a technology-enabled marketplace facilitating connections between customers and independent service providers."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "15.2. Except where liability cannot legally be excluded, Sajoo is not responsible for:"
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Independent artists’ professional performance or workmanship."
+      }
+     ],
+     [
+      {
+       "text": "Personal disputes between customers and artists."
+      }
+     ],
+     [
+      {
+       "text": "Losses arising from inaccurate information supplied by users."
+      }
+     ],
+     [
+      {
+       "text": "Delays caused by circumstances beyond reasonable control."
+      }
+     ],
+     [
+      {
+       "text": "Injuries, accidents, property damage or other incidents occurring during the provision of services by independent providers."
+      }
+     ],
+     [
+      {
+       "text": "Actions or omissions of independent third-party service providers."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "15.3. Sajoo does not operate as an insurer and does not automatically provide insurance coverage for customers, artists, bookings, personal belongings or service-related incidents."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "15.4. Nothing in these Terms excludes any responsibility or liability that cannot be excluded under applicable Indian law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "15.5. To the maximum extent permitted by law, Sajoo will not be liable for indirect, incidental, special or consequential losses arising from the use of the Platform."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "16. DISCLAIMER OF WARRANTIES",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "16.1. The Platform is provided on an “as available” basis."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "16.2. Sajoo does not warrant that:"
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "The Platform will operate without interruptions."
+      }
+     ],
+     [
+      {
+       "text": "All information will always be accurate or current."
+      }
+     ],
+     [
+      {
+       "text": "The Platform will be free from technical errors."
+      }
+     ],
+     [
+      {
+       "text": "Every artist or service provider will remain available."
+      }
+     ],
+     [
+      {
+       "text": "Every booking will result in a particular service outcome."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "16.3. Sajoo will make reasonable efforts to maintain Platform availability, security and reliability."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "17. PROHIBITED ACTIVITIES",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Users must not:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "17.1. Use Sajoo for unlawful activities."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "17.2. Impersonate another individual or provide false identity information."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "17.3. Attempt unauthorised access to Platform systems or accounts."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "17.4. Introduce malicious software, viruses or harmful code."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "17.5. Interfere with the Platform’s security or functionality."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "17.6. Manipulate bookings, reviews, payments or loyalty programmes."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "17.7. Harass, threaten, exploit or discriminate against other users."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "17.8. Use automated systems to scrape, extract or misuse Platform information without permission."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "17.9. Circumvent Platform charges or engage in fraudulent transactions."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "18. SUSPENSION AND TERMINATION",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "18.1. Sajoo reserves the right to temporarily suspend, restrict or permanently terminate an account where there is reasonable evidence of:"
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "items": [
+     [
+      {
+       "text": "Violation of these Terms."
+      }
+     ],
+     [
+      {
+       "text": "Fraudulent or suspicious activity."
+      }
+     ],
+     [
+      {
+       "text": "Repeated booking failures or cancellations."
+      }
+     ],
+     [
+      {
+       "text": "Misconduct or harassment."
+      }
+     ],
+     [
+      {
+       "text": "False documents or misrepresentation."
+      }
+     ],
+     [
+      {
+       "text": "Unauthorised use of Platform content."
+      }
+     ],
+     [
+      {
+       "text": "Conduct harmful to customers, artists or the Company."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "18.2. Where appropriate, Sajoo may provide an opportunity to explain or resolve the issue before taking action."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "18.3. Termination does not affect obligations or liabilities that arose before termination."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "18.4. Users may request account closure through Sajoo’s designated support channels, subject to applicable legal, financial and record-retention requirements."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "19. INDEMNIFICATION",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Users agree, to the extent permitted by applicable law, to indemnify and hold harmless INOOKEY AI TECHNOLOGY PRIVATE LIMITED, its directors, employees, representatives and affiliates against claims, losses, damages, liabilities and reasonable expenses arising from:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "19.1. Violation of these Terms."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "19.2. Fraudulent, unlawful or unauthorised use of the Platform."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "19.3. Infringement of third-party intellectual property or other rights."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "19.4. False or misleading information submitted by the user."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "19.5. Misconduct or negligence in connection with services independently provided by the user."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "This clause does not apply to the extent that the relevant loss results from the Company’s own negligence, wilful misconduct or other liability that cannot legally be excluded."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "20. PRIVACY AND DATA PROTECTION",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "20.1. Sajoo may collect and process personal information necessary to provide its services, including contact details, account information, booking information, location data and payment-related information."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "20.2. Such information will be handled in accordance with Sajoo’s Privacy Policy and applicable Indian data protection laws."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "20.3. Users consent to the collection and processing of personal information in accordance with the applicable Privacy Policy and valid consent requirements."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "20.4. Sajoo may share relevant information with artists, customers, payment providers and other authorised service partners where necessary to facilitate bookings and operate the Platform."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "20.5. Users may exercise their applicable privacy and data protection rights through the designated communication channels."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "21. FORCE MAJEURE",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Sajoo will not be held responsible for delays or failures resulting from events beyond its reasonable control, including natural disasters, pandemics, government restrictions, strikes, civil disturbances, power failures, internet disruptions, cyberattacks or other unforeseen circumstances."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Where possible, Sajoo will make reasonable efforts to minimise the impact of such events."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "22. GOVERNING LAW AND DISPUTE RESOLUTION",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "22.1. These Terms will be governed by and interpreted in accordance with the laws of India."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "22.2. Any dispute arising out of or relating to these Terms should first be addressed through good-faith discussions between the concerned parties."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "22.3. If the dispute cannot be resolved amicably, it will be subject to the jurisdiction of the competent courts in Mumbai, Maharashtra, India, subject to applicable law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "22.4. Nothing in this clause limits any statutory rights or remedies available to consumers under applicable Indian law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "23. SEVERABILITY",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "If any provision of these Terms is found to be invalid, unlawful or unenforceable, the remaining provisions will continue to remain in effect to the extent permitted by law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "24. ENTIRE AGREEMENT",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "These Terms, together with the Privacy Policy, Cancellation and Refund Policy, Artist Terms and Conditions and other applicable Platform policies, constitute the agreement governing the use of Sajoo."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "In case of any inconsistency, the applicable specific policy will govern the relevant subject matter to the extent of the inconsistency, subject to applicable law."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "25. CONTACT INFORMATION",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "For questions, complaints, support requests or concerns regarding these Terms, please contact:"
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "SAJOO",
+      "bold": true
+     },
+     {
+      "text": "Operated by: "
+     },
+     {
+      "text": "INOOKEY AI TECHNOLOGY PRIVATE LIMITED",
+      "bold": true
+     },
+     {
+      "text": "Email: info@inookey.co.ukLocation: Mumbai, Maharashtra, India."
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "© 2026 INOOKEY AI TECHNOLOGY PRIVATE LIMITED. All Rights Reserved.",
+      "bold": true
+     }
+    ]
+   },
+   {
+    "type": "spacer"
+   },
+   {
+    "type": "paragraph",
+    "spans": [
+     {
+      "text": "Every Celebration Begins with Sajoo."
+     }
+    ]
+   }
+  ]
+ }
+}
